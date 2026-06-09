@@ -1,4 +1,4 @@
 #!/usr/bin/env ruby
-require File.join(File.dirname(__FILE__), '..', 'lib', 'neocities')
+require File.expand_path('../lib/neocities', __dir__)
 cli = Neocities::CLI.new ARGV
 cli.run

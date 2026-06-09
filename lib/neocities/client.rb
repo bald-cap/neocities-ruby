@@ -1,6 +1,6 @@
 begin
   require 'openssl/win/root' if Gem.win_platform?
-rescue
+rescue LoadError
 end
 
 require 'json'

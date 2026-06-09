@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.summary       = %q{Neocities.org CLI and API client}
   spec.homepage      = "https://neocities.org"
   spec.license       = "MIT"
-  spec.files         = `git ls-files | grep -Ev '^(test)'`.split("\n")
+  spec.files         = `git ls-files`.split("\n").reject { |f| f.start_with?('test') }
   spec.executables   = ['neocities']
   spec.test_files    = spec.files.grep(%r{^(tests)/})
   spec.require_paths = ["lib"]
@@ -26,4 +26,5 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'rake',                '~> 13',   '>= 13.3.0'
   spec.add_dependency 'whirly',              '~> 0.3',  '>= 0.3.0'
   spec.add_dependency 'openssl',             '~> 3.3',  '>= 3.3.1'
+  spec.add_dependency 'fiddle'
 end
